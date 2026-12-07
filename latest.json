@@ -1,37 +1,27 @@
 {
-  "version": "0.6.9",
+  "version": "0.7.0",
   "date": "2026-12-07",
   "notes": [
-    "Family dashboard: every PC at a glance on Home, with groups (Home, Office…) and each PC's last reading in All my PCs",
-    "Mute the PC microphone from the phone and the widget",
-    "Button deck: scenes as big buttons, with keyboard shortcuts",
-    "Reminders set on the phone pop up on the PC",
-    "Scan to PC: photograph a page and it lands on the PC as a PDF",
-    "Hear the PC's sound in your phone's headphones",
-    "Delete your account from the app"
+    "Wake when I come home now works reliably: the PC wakes even when Android missed you leaving",
+    "Family dashboard: every PC at a glance on Home, with groups in All my PCs"
   ],
   "notesSq": [
-    "Paneli i familjes: të gjithë kompjuterët me një shikim te Kreu, me grupe (Shtëpia, Zyra…) dhe matjen e fundit të secilit te Të gjithë kompjuterët e mi",
-    "Hesht mikrofonin e kompjuterit nga telefoni dhe widget-i",
-    "Paneli i butonave: skenat si butona të mëdhenj, me shkurtore tastiere",
-    "Kujtesat e vendosura në telefon shfaqen në kompjuter",
-    "Skano te kompjuteri: fotografo një faqe dhe ajo arrin si PDF",
-    "Dëgjo zërin e kompjuterit në kufjet e telefonit",
-    "Fshi llogarinë nga aplikacioni"
+    "Ndiz kur vij në shtëpi tani punon me siguri: kompjuteri ndizet edhe kur Android nuk e vuri re që u largove",
+    "Paneli i familjes: të gjithë kompjuterët me një shikim te Kreu, me grupe te Të gjithë kompjuterët e mi"
   ],
   "windows": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.6.9/NEXUS-Agent-Setup-0.6.9.exe",
-    "sha256": "e65ac848cfab8a4105a659ab89513ed16c9d7d2f1eae3372dc9108a2451570fa",
-    "bytes": 89819892
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-Agent-Setup-0.7.0.exe",
+    "sha256": "ceceb34cb1f35c9887f065a6b40e4ed02ec1c0e9b17745dd3157df4f462e76f0",
+    "bytes": 89812078
   },
   "windowsLab": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.6.9/NEXUS-Agent-Setup-0.6.9.exe",
-    "sha256": "e65ac848cfab8a4105a659ab89513ed16c9d7d2f1eae3372dc9108a2451570fa",
-    "bytes": 89819892
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-Agent-Setup-0.7.0.exe",
+    "sha256": "ceceb34cb1f35c9887f065a6b40e4ed02ec1c0e9b17745dd3157df4f462e76f0",
+    "bytes": 89812078
   },
   "android": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.6.9/NEXUS-0.6.9.apk",
-    "sha256": "af31ac8c24bc1ce72ca5a09aa6e7db0821922567906247be1c036f2c88294833",
-    "bytes": 49667795
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-0.7.0.apk",
+    "sha256": "3adf8b16de7e56c94368b04665a8e52dcf134d940cdcec9b85de2c96f654aa7b",
+    "bytes": 49669179
   }
 }
