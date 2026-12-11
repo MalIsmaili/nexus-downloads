@@ -1,27 +1,27 @@
 {
-  "version": "0.7.0",
-  "date": "2026-12-07",
+  "version": "0.7.1",
+  "date": "2026-12-11",
   "notes": [
-    "Wake when I come home now works reliably: the PC wakes even when Android missed you leaving",
-    "Family dashboard: every PC at a glance on Home, with groups in All my PCs"
+    "Smoother app: pages open faster and tabs fade instead of jumping",
+    "Security: the home screen widget's buttons only work from the widget itself"
   ],
   "notesSq": [
-    "Ndiz kur vij në shtëpi tani punon me siguri: kompjuteri ndizet edhe kur Android nuk e vuri re që u largove",
-    "Paneli i familjes: të gjithë kompjuterët me një shikim te Kreu, me grupe te Të gjithë kompjuterët e mi"
+    "Aplikacion më i rrjedhshëm: faqet hapen më shpejt dhe skedat kalojnë butë",
+    "Siguri: butonat e miniaplikacionit në ekranin kryesor punojnë vetëm nga vetë miniaplikacioni"
   ],
   "windows": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-Agent-Setup-0.7.0.exe",
-    "sha256": "ceceb34cb1f35c9887f065a6b40e4ed02ec1c0e9b17745dd3157df4f462e76f0",
-    "bytes": 89812078
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.1/NEXUS-Agent-Setup-0.7.1.exe",
+    "sha256": "77ebe85b8cb55f7b92b81a878d826a18d279edf7bb2713e3c6839c9233f42ce5",
+    "bytes": 89800962
   },
   "windowsLab": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-Agent-Setup-0.7.0.exe",
-    "sha256": "ceceb34cb1f35c9887f065a6b40e4ed02ec1c0e9b17745dd3157df4f462e76f0",
-    "bytes": 89812078
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.1/NEXUS-Agent-Setup-0.7.1.exe",
+    "sha256": "77ebe85b8cb55f7b92b81a878d826a18d279edf7bb2713e3c6839c9233f42ce5",
+    "bytes": 89800962
   },
   "android": {
-    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.0/NEXUS-0.7.0.apk",
-    "sha256": "3adf8b16de7e56c94368b04665a8e52dcf134d940cdcec9b85de2c96f654aa7b",
-    "bytes": 49669179
+    "url": "https://github.com/MalIsmaili/nexus-downloads/releases/download/v0.7.1/NEXUS-0.7.1.apk",
+    "sha256": "bb48bd5eea820cc3519a334c79db34002fed0d9f9ec152fe3084ad147a2b6472",
+    "bytes": 49670023
   }
 }
